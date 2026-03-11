@@ -13,3 +13,5 @@ class ProductManager:
         if product in self.products:
             self.products.remove(product)
         return self.products
+    def calculateDiscount(self, price, discount_percent):
+        return price - (price * discount_percent / 100)
