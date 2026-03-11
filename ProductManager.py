@@ -14,4 +14,11 @@ class ProductManager:
             self.products.remove(product)
         return self.products
     def calculateDiscount(self, price, discount_percent):
+        """
+        Args:
+            price (float): Original price of the product
+            discount_percent (float): Discount to apply, e.g. 10 for 10%
+        Returns:
+            float: The discounted price
+        """
         return price - (price * discount_percent / 100)
